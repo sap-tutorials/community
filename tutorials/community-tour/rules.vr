@@ -1,0 +1,75 @@
+
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+Which of the following statements appear under Participation Etiquette?
+
+###Match
+@stored-in-ims
+[ ] Encourage free sharing of knowledge.
+[ ] Ask members to share their email address so you can contact them directly.
+[ ] Be tolerant and considerate.
+[ ] Act professionally, ethically and with integrity.
+[ ] Tell readers to follow you on social media.
+[VALIDATE_3]
+
+
+[VALIDATE_4]
+###Rule
+multiple-choice
+
+###Question
+Which of the following is considered unacceptable content?
+
+###Match
+@stored-in-ims
+[ ] Spam.
+[ ] Your unique knowledge and personal insights.
+[ ] A recap of an event that you recently attended.
+[ ] Personally identifying, confidential, or private information (e.g., e-mail, phone number, userID, address).
+[ ] Content copied and posted without the permission of the content owner (e.g., text, photos, videos).
+[VALIDATE_4]
+
+[VALIDATE_9]
+###Rule
+single-choice
+
+###Question
+True or False: The question author is the only person who can accept a solution to a question.
+
+###Match
+@stored-in-ims
+[ ] True
+[ ] False
+[VALIDATE_9]
+
+[VALIDATE_10]
+###Rule
+multiple-choice
+
+###Question
+Which of the following are grounds for rejection or removal of blogging content?
+
+###Match
+@stored-in-ims
+[ ] Content that shares your unique knowledge and opinions.
+[ ] Content that is threatening or defamatory toward any other member or toward an SAP employee.
+[ ] Content that exposes other people’s personal information.
+[ ] "Rants," "slams," or legal threats against SAP or another company or competitor.
+[VALIDATE_10]
+
+[VALIDATE_11]
+###Rule
+multiple-choice
+
+###Question
+Which of the following statements are true?
+
+###Match
+@stored-in-ims
+[ ] You should avoid clickbait titles.
+[ ] A teaser is mandatory.
+[ ] The body contains the primary information.
+[VALIDATE_11]
